@@ -1,0 +1,30 @@
+:root { --bg:#f6f7f9; --card:#fff; --text:#1c2430; --muted:#5d6877; --line:#d9dee5; --accent:#1f5eff; --danger:#c62828; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#12161c; --card:#1b2129; --text:#e8ecf1; --muted:#9aa5b3; --line:#2c3541; --accent:#6c93ff; --danger:#ef6b6b; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.5 system-ui, sans-serif; }
+.center { text-align:center; margin-top:4rem; }
+main { max-width:760px; margin:0 auto; padding:1.5rem 1rem 3rem; }
+main.auth { max-width:380px; margin-top:8vh; }
+form { display:flex; flex-direction:column; gap:.75rem; }
+input, select, textarea { padding:.55rem .7rem; border:1px solid var(--line); border-radius:6px; background:var(--card); color:inherit; font:inherit; width:100%; }
+button { padding:.55rem .9rem; border:1px solid var(--accent); background:var(--accent); color:#fff; border-radius:6px; font:inherit; cursor:pointer; }
+button:disabled { opacity:.6; cursor:wait; }
+button.ghost { background:transparent; color:var(--accent); }
+button.danger { background:transparent; color:var(--danger); border-color:var(--danger); }
+:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+header { display:flex; justify-content:space-between; align-items:center; }
+.row { display:flex; gap:.6rem; align-items:center; flex-wrap:wrap; }
+.row label { flex:1; font-size:.9rem; color:var(--muted); }
+.toolbar { display:grid; grid-template-columns:2fr 1fr 1fr auto; gap:.6rem; margin:1rem 0; }
+@media (max-width:640px) { .toolbar { grid-template-columns:1fr 1fr; } .toolbar input { grid-column:1 / -1; } }
+.issue-form { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:1rem; margin-bottom:1rem; }
+.issue-form h2 { margin:0; font-size:1.1rem; }
+.list { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:.6rem; }
+.list li { display:flex; justify-content:space-between; gap:1rem; background:var(--card); border:1px solid var(--line); border-radius:8px; padding:.8rem 1rem; }
+.list p { margin:.2rem 0 .5rem; color:var(--muted); white-space:pre-wrap; }
+.tag { display:inline-block; font-size:.8rem; padding:.05rem .55rem; border:1px solid var(--line); border-radius:99px; margin-right:.4rem; }
+.p-HIGH { border-color:var(--danger); color:var(--danger); }
+.error { color:var(--danger); margin:0; }
+.empty { color:var(--muted); text-align:center; margin-top:2rem; }
