@@ -4,4 +4,4 @@ AI TOOL = Claude
 3.docker success
 4.how can i add mvbw in my existing folder
 5.fix pom .xml
-6. fix frotend isssue page
+6. fix frontend isssue page
